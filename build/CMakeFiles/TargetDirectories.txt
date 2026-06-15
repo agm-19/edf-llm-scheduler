@@ -1,0 +1,5 @@
+/home/claude/deadline_scheduler/build/CMakeFiles/benchmark.dir
+/home/claude/deadline_scheduler/build/CMakeFiles/test_scheduler.dir
+/home/claude/deadline_scheduler/build/CMakeFiles/test.dir
+/home/claude/deadline_scheduler/build/CMakeFiles/edit_cache.dir
+/home/claude/deadline_scheduler/build/CMakeFiles/rebuild_cache.dir
